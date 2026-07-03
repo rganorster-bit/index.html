@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Song Challenge</title>
+
+<style>
+
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    height:100vh;
+    background:#f5f9ff;
+    font-family:Arial,sans-serif;
+    text-align:center;
+}
+
+h1{
+    font-size:34px;
+    margin-bottom:30px;
+    color:#003366;
+}
+
+#word{
+    font-size:80px;
+    color:#005bbb;
+    font-weight:bold;
+    margin:40px;
+}
+
+button{
+    padding:18px 40px;
+    font-size:24px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    background:#005bbb;
+    color:white;
+}
+
+p{
+    font-size:22px;
+    max-width:700px;
+    margin:0 20px 40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🎵 SONG CHALLENGE 🎵</h1>
+
+<p>
+Find as many songs as you can that contain the following word:
+</p>
+
+<div id="word"></div>
+
+<button onclick="newWord()">Generate New Word</button>
+
+<script>
+
+const words=[
+"Love",
+"Heart",
+"Baby",
+"Night",
+"Day",
+"Sun",
+"Moon",
+"Star",
+"Sky",
+"Fire",
+"Rain",
+"Dream",
+"Home",
+"Dance",
+"Light",
+"Smile",
+"Girl",
+"Boy",
+"Time",
+"World",
+"Life",
+"Angel",
+"Blue",
+"Happy",
+"Summer"
+];
+
+function newWord(){
+
+const randomWord=words[Math.floor(Math.random()*words.length)];
+
+document.getElementById("word").innerHTML=randomWord;
+
+}
+
+newWord();
+
+</script>
+
+</body>
+</html>
